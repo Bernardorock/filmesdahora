@@ -1,0 +1,10 @@
+{
+    "name": "bernardo.buarte/projeto-servidor-filmes",
+    "description": "ipv4",
+    "type": "project",
+    "autoload":
+    {
+      "psr-4":{"App\\":"php/classe/"}  
+    },
+    "require": {}
+}
